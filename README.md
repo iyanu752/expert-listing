@@ -19,3 +19,5 @@ I had to truncate data for smaller pc screens, but for mobule devices, i took so
 The most challenging part came from the most unexpected area, that is the budgetting modal,
 Implementing the backdrop and background accourding to how it was done was very tricky considering the fact that another mini layout had to be done undernieth then a blur effect had to be put ontop , then the icon on top
 
+Overall this was an interesting project, and id like to see what the reviews are like
+
