@@ -19,3 +19,25 @@ I had to truncate data for smaller pc screens, but for mobule devices, i took so
 The most challenging part came from the most unexpected area, that is the budgetting modal,
 Implementing the backdrop and background accourding to how it was done was very tricky considering the fact that another mini layout had to be done undernieth then a blur effect had to be put ontop , then the icon on top
 
+
+## Here are some images of the desktop and mobile views
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
+
+![alt text](image-3.png)
+
+![alt text](image-4.png)
+
+![alt text](image-5.png)
+
+![alt text](image-6.png)
+
+![alt text](image-7.png)
+
+![alt text](image-8.png)
+
+![alt text](image-9.png)
