@@ -41,3 +41,5 @@ Implementing the backdrop and background accourding to how it was done was very 
 ![alt text](image-8.png)
 
 ![alt text](image-9.png)
+Overall this was an interesting project, and id like to see what the reviews are like
+
