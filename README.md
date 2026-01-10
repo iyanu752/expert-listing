@@ -1,73 +1,21 @@
-# React + TypeScript + Vite
+![alt text](src/assets/expertListingLogo.svg)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+ # DEV NOTE
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+I like the minimalist design although there were some challenges and some assumtions which i will get to soon 
 
-## React Compiler
+I used some creative priviledges and my knowledge of user experience to implement a mobile responsive mode, that means you can view the project on all devices
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Assumptions
 
-## Expanding the ESLint configuration
+1. I could not get the figma icons for the profile dropdown so i had to use icons from an external library
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+2. The design was made for much bigger screens, this made replicating to pixel perfection a little bit more tricky, of course idd still win when it comes to front end design tho.
+I had to truncate data for smaller pc screens, but for mobule devices, i took some previleges with the design
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Challenges
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+The most challenging part came from the most unexpected area, that is the budgetting modal,
+Implementing the backdrop and background accourding to how it was done was very tricky considering the fact that another mini layout had to be done undernieth then a blur effect had to be put ontop , then the icon on top
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
-
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
-
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
